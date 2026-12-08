@@ -1,0 +1,351 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e5e5;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 25px;
+    color: #333;
+}
+
+
+/* CONTENEUR */
+
+.cv-container {
+    max-width: 1050px;
+    margin: auto;
+    background: white;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    align-items: center;
+    background: #07509c;
+    color: white;
+    min-height: 280px;
+    padding: 35px;
+}
+
+.photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid white;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin-right: 60px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.identity h1 {
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+.identity h1 span {
+    color: #f8f9fa;
+    font-weight: 300;
+}
+
+.poste {
+    margin-top: 20px;
+    font-size: 19px;
+    color: #dceeff;
+}
+
+
+/* CONTACT */
+
+.contact {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #050505;
+    color: white;
+    padding: 16px;
+    font-size: 14px;
+}
+
+
+/* MAIN CONTENT */
+
+.content {
+    display: grid;
+    grid-template-columns: 33% 67%;
+}
+
+
+/* LEFT COLUMN */
+
+.left-column {
+    background: #f0f6fc;
+    padding: 30px 20px;
+}
+
+.left-column section {
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #c7d9e6;
+}
+
+
+/* RIGHT COLUMN */
+
+.right-column {
+    padding: 30px;
+}
+
+.right-column section {
+    margin-bottom: 35px;
+}
+
+
+/* TITRES */
+
+section h2 {
+    color: #07518e;
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+
+/* FORMATION */
+
+.timeline {
+    border-left: 3px solid #9dbdce;
+    margin-left: 15px;
+    padding-left: 20px;
+}
+
+.item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.item::before {
+    content: "";
+    position: absolute;
+    left: -27px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #07518e;
+}
+
+.item h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.item strong {
+    color: #07518e;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.item p {
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+
+/* COMPETENCES */
+
+.skill {
+    margin-bottom: 18px;
+}
+
+.skill span {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: #d7e2eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.bar div {
+    height: 100%;
+    background: #07518e;
+    border-radius: 20px;
+}
+
+
+/* PERSONNALITES */
+
+.simple-list {
+    list-style: none;
+}
+
+.simple-list li {
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+
+/* LANGUES */
+
+.language {
+    margin-bottom: 20px;
+}
+
+.language p {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.language small {
+    display: block;
+    margin-top: 5px;
+    color: #555;
+}
+
+
+/* PROFIL */
+
+.profile {
+    background: #eef5fb;
+    padding: 22px;
+    border-radius: 12px;
+    line-height: 1.8;
+    font-size: 14px;
+    text-align: justify;
+}
+
+
+/* EXPERIENCES */
+
+.experience {
+    border-left: 3px solid #9dbdce;
+    padding-left: 20px;
+    margin-left: 10px;
+    margin-bottom: 45px;
+    position: relative;
+}
+
+.experience::before {
+    content: "";
+    position: absolute;
+    left: -8px;
+    top: 0;
+    width: 11px;
+    height: 11px;
+    background: #07518e;
+    border-radius: 50%;
+}
+
+.experience h3 {
+    color: #07518e;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.experience h3 i {
+    color: #444;
+    font-weight: normal;
+    font-size: 13px;
+}
+
+.experience strong {
+    font-size: 14px;
+}
+
+.experience ul {
+    padding-left: 18px;
+    margin-top: 12px;
+}
+
+.experience li {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+
+/* CENTRES D'INTERET */
+
+.interests {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.interests span {
+    font-size: 35px;
+    color: #07518e;
+}
+
+.interests p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .photo {
+        width: 160px;
+        height: 160px;
+        margin: 0 0 20px 0;
+    }
+
+    .identity h1 {
+        font-size: 35px;
+    }
+
+    .poste {
+        font-size: 14px;
+    }
+
+    .contact {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .left-column,
+    .right-column {
+        padding: 25px;
+    }
+
+}
